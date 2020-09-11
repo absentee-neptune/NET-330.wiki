@@ -7,3 +7,8 @@
 Original Packet Tracer File
 
 1. Configure the Edge Switches
+
+2. Configure Trunking on Core Switches
+3. Connect Edge Switches to Core Switches
+4. Enable Routing on East-Core Switch
+5. Configure East-West Trunk
