@@ -14,7 +14,7 @@ _Initial Network Configuration_
 
 ***
 
-1. Configure the Edge Switches
+1. **Configure the Edge Switches**
 
 * Add VLANs to the VLAN database
     * VLANs 100 and 110 to all    
@@ -48,7 +48,7 @@ _Initial Network Configuration_
 
 ***
 
-2. Configure Trunking on Core Switches
+2. **Configure Trunking on Core Switches**
 
 * Configure trunk ports for Core switches
     * Add VLANs 100, 110, 130, and 140 to the VLAN database on Core Switches
@@ -58,13 +58,13 @@ _Initial Network Configuration_
 
 ***
 
-3. Connect Edge Switches to Core Switches
+3. **Connect Edge Switches to Core Switches**
 
 * Create a Copper "cross-over" connection between Edge Switch and Core Switch trunk ports
 
 ***
 
-4. Enable Routing on East-Core Switch (using CLI)
+4. **Enable Routing on East-Core Switch (using CLI)**
 
 * Enable routing on the East-Core Switch   
     `(config)ip routing`
@@ -77,7 +77,7 @@ _Initial Network Configuration_
 
 ***
 
-5. Configure East-West Trunk
+5. **Configure East-West Trunk**
 * Configure Gigabit Ethernet 0/1 on both East and West core switches as trunk ports for the defined VLANs
 
 * Use the Copper "cross-over" connector to connect those trunk ports
