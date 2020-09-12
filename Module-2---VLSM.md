@@ -70,7 +70,7 @@ _Initial Network Configuration_
     `(config)ip routing`
 
 * Assign the router (gateway) addresses of VLANs 100, 110, 130, 140 to the East-Core Switch   
-    `config)interface vlan x` (brings you into VLAN interface config mode)   
+    `(config)interface vlan x` (brings you into VLAN interface config mode)   
     `(config-if)ip address 10.27.x.1 255.255.x.x`
 
 * Go back to each End-User Device and assign the appropriate gateway addresses for East and West
