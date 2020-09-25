@@ -10,11 +10,11 @@
   * This pool for VLAN 1 Management
 * Creating a Pool for each VLAN
   * Default gateway is the router address for that VLAN
-  * Leave DNS at 0.0.0.0 (unless you have a DNS Server, then add the IP of that server)
+  * Leave DNS at `0.0.0.0` (unless you have a DNS Server, then add the IP of that server)
   * Start IP address - the first IP that you want to assign
   * Subnet Mask for that VLAN
   * Maximum Users - set this close to the requirements in the Subnet Table
-  * TFTP leave at 0.0.0.0
+  * TFTP leave at `0.0.0.0`
 
 ***
 
