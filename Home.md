@@ -2,6 +2,5 @@
 
 ### Module 1 - IP Review
 ### [[Module 2 - VLSM]]
-### [[Module 2 - VLSM]]
 ### [[Module 3 - DHCP]]
 ### [[Module 4 - DNS]]
