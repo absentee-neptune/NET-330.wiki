@@ -13,6 +13,8 @@
 * Add all of the Directly Connected Networks on that router with an _Area_
   * `#(config-router)network network-address wildcard-mask area #`
 
+**OSPF Authentication**
+
 **Side Notes**
 * There can be multiple networks on the same instance for the same _Area_
   * For me, it only worked that way when configuring a network with one OSPF _Area_
