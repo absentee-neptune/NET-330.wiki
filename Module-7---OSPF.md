@@ -18,15 +18,15 @@
   * Plain Text
     * A password in plain text is added to the OSPF area which is used for OSPF routing traffic authentication
     * Plain Text Authentication is enabled with this command in each router OSPF configuration:
-      * `area 0 authentication`
+      * `#(config-router)area 0 authentication`
     * Then a password is set on all interfaces that use the same OSPF area:
-      * `ip ospf authentication-key password`
+      * `#(config-if)ip ospf authentication-key password`
   * MD5
     * Uses a key and key-id. These are configured on the routers that are using them, which creates a hash value that is added to the appropriate routing traffic. The created hash value is what is used when authenticating OSPF routing traffic.
     * MD5 Authentication is enabled with this command in each router OSPF configuration:
-      * `area 0 authentication message-digest`
+      * `#(config-router)area 0 authentication message-digest`
     * Then a password is set on all interfaces that use the same OSPF area:
-      * `ip ospf message-digest-key 1 md5 password`
+      * `#(config-if)ip ospf message-digest-key 1 md5 password`
 
 **Side Notes**
 * There can be multiple networks on the same instance for the same _Area_
